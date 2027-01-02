@@ -1,0 +1,8 @@
+{
+  "name": "bisavad",
+  "main": "reminders/src/index.js",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": { "bindings": [{ "name": "REMINDERS", "class_name": "Reminders" }, { "name": "BOARD", "class_name": "Board" }, { "name": "PROGRESS", "class_name": "Progress" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Reminders"] }, { "tag": "v2", "new_sqlite_classes": ["Board"] }, { "tag": "v3", "new_sqlite_classes": ["Progress"] }],
+  "observability": { "enabled": true }
+}
